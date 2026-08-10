@@ -1,0 +1,29 @@
+# PyTorch with CUDA 12.1 Support (matches driver version 13.1 on RTX 4050)
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch>=2.2.0
+torchvision>=0.17.0
+
+# Neuroimaging & Math
+nibabel>=5.2.0
+SimpleITK>=2.3.1
+numpy>=1.24.0,<2.0.0
+opencv-python>=4.9.0
+
+# Feature Extraction & Machine Learning
+# pyradiomics is installed separately in the script to ensure pre-requisites are met
+scikit-learn>=1.4.0
+xgboost>=2.0.3
+pandas>=2.2.0
+openpyxl>=3.1.5
+
+# Vector Database, RAG & Backend
+greenlet<=3.2.4
+chromadb>=0.4.24
+langchain>=0.1.12
+langchain-openai>=0.0.8
+langchain-community>=0.0.28
+fastapi>=0.110.0
+uvicorn>=0.28.0
+pydantic>=2.6.4
+python-dotenv>=1.0.1
+sentence-transformers>=2.2.2

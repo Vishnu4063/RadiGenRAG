@@ -1,0 +1,23 @@
+# PyRadiomics configuration file for RadiGenRAG-Oncology
+# Extracted features include shape, first-order intensity statistics, and texture matrices
+# Features are calculated on the original image, Wavelet filtered, and Laplacian of Gaussian (LoG) filtered images.
+
+setting:
+  binWidth: 25
+  resampledPixelSpacing: [1, 1, 1]
+  interpolator: 'sitkLinear'
+  preCrop: true
+  padDistance: 5
+
+imageType:
+  Original: {}
+  Wavelet: {}
+  LoG:
+    sigma: [1.0, 2.0, 3.0]
+
+featureClass:
+  shape:
+  firstorder:
+  glcm:
+  glrlm:
+  glszm:
