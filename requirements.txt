@@ -27,3 +27,4 @@ uvicorn>=0.28.0
 pydantic>=2.6.4
 python-dotenv>=1.0.1
 sentence-transformers>=2.2.2
+grad-cam>=1.5.0

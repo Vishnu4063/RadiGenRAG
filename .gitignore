@@ -27,6 +27,7 @@ data/output_saliency/
 vector_store/
 ValidPatients/
 *.xlsx
+/models/
 
 # Node
 frontend/node_modules/
