@@ -1,0 +1,33 @@
+Clinical Practice Guidelines: MGMT Promoter Methylation & Biomarker Prognostics in Oncology
+========================================================================================
+
+Section 1: O6-Methylguanine-DNA Methyltransferase (MGMT) Promoter Methylation
+
+1.1 Biological Function & Predictive Value:
+- MGMT is a DNA repair enzyme that removes alkyl groups from the O6 position of guanine, thereby neutralizing DNA damage induced by alkylating chemotherapeutic agents such as Temozolomide (TMZ) and Lomustine (CCNU).
+- Epigenetic silencing of the MGMT gene via promoter hypermethylation suppresses enzyme expression, impairing DNA repair capacity.
+- MGMT promoter methylation is the primary predictive biomarker for response to alkylating chemotherapy in glioblastoma and high-grade gliomas.
+
+1.2 Clinical Significance & Survival Metrics:
+- MGMT Methylated Gliomas:
+  - Patients receiving concomitant chemoradiotherapy (Stupp regimen: 60 Gy radiotherapy + daily Temozolomide 75 mg/m2 followed by 6 cycles of adjuvant Temozolomide 150-200 mg/m2) demonstrate significantly improved median overall survival (OS) of 21.7 to 26.3 months compared to 12.7 to 15.3 months in unmethylated tumors.
+  - Two-year survival rate increases from ~14% in unmethylated cases to ~46-49% in methylated cases.
+  - In elderly patients (> 65 years), MGMT methylation status guides therapy selection: methylated patients benefit strongly from Temozolomide monotherapy or short-course RT plus TMZ, whereas unmethylated elderly patients derive minimal benefit from TMZ and may be treated with short-course radiotherapy alone.
+
+- MGMT Unmethylated Gliomas:
+  - Unmethylated status indicates relative resistance to alkylating chemotherapy.
+  - Standard chemoradiotherapy remains the default regimen for fit young patients, but clinical trials evaluating novel targeted agents, immunotherapy, or tumor treating fields (TTFields) are strongly recommended.
+
+Section 2: 1p/19q Co-deletion Prognostic Significance
+
+2.1 Diagnostic & Prognostic Value:
+- Complete co-deletion of 1p and 19q chromosomal arms (1p/19q codeletion) is an obligate diagnostic marker for Oligodendroglioma, IDH-mutant.
+- 1p/19q co-deletion confers a highly favorable prognosis and durable sensitivity to combined chemotherapy (PCV regimen: Procarbazine, CCNU/Lomustine, and Vincristine) and radiotherapy.
+- Long-term follow-up from RTOG 9402 and EORTC 26951 trials demonstrates a median overall survival exceeding 14.7 years for 1p/19q codeleted patients receiving early chemo-radiation vs 7.3 years with radiation alone.
+
+Section 3: Integrated Prognostic Risk Stratification
+
+- Category 1 (Favorable Risk): IDH-mutant, 1p/19q-codeleted, MGMT methylated (Oligodendroglioma). Longest survival expectancy (> 15 years).
+- Category 2 (Intermediate Risk): IDH-mutant, 1p/19q-intact, MGMT methylated (Astrocytoma, Grade 2/3). Median survival 7-10+ years.
+- Category 3 (High Risk): IDH-wildtype, MGMT methylated (Glioblastoma, Grade 4). Median survival 22-26 months.
+- Category 4 (Very High Risk): IDH-wildtype, MGMT unmethylated (Glioblastoma, Grade 4). Median survival 12-15 months; high rate of early progression.

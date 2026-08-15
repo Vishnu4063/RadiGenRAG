@@ -1,0 +1,29 @@
+WHO Classification of Tumors of the Central Nervous System (5th Edition, 2021)
+================================================================================
+
+Section 1: Diagnostic Taxonomy and Molecular Subtyping of Adult-Type Diffuse Gliomas
+
+The 5th Edition of the WHO Classification of Central Nervous System Tumors (WHO CNS5) establishes a fundamental paradigm shift by incorporating essential molecular diagnostic criteria into the classification of diffuse gliomas. Tumor taxonomy is no longer based solely on histological features but requires integrated diagnoses combining histopathology and molecular markers (IDH status, 1p/19q codeletion, TERT promoter, CDKN2A/B deletion).
+
+1.1 IDH-Mutant Gliomas:
+- Astrocytoma, IDH-mutant (WHO Grades 2, 3, and 4):
+  - Defined by IDH1 (most commonly p.R132H, followed by p.R132C, p.R132G, p.R132S) or IDH2 (p.Arg172Trp) mutations, in the absence of 1p/19q codeletion.
+  - Grade 2: Low-grade lesion with minimal atypia and low mitotic activity. Median overall survival ranges from 10 to 12 years.
+  - Grade 3: Anaplastic lesion exhibiting nuclear atypia, elevated mitotic index (> 5 mitoses / 10 HPF), and cellular pleomorphism.
+  - Grade 4: Previously termed "secondary glioblastoma", now designated as Astrocytoma, IDH-mutant, Grade 4 if microvascular proliferation, necrosis, OR homozygous deletion of CDKN2A/B is present. Homozygous deletion of CDKN2A/B is a strong independent predictor of adverse clinical outcomes, reclassifying an IDH-mutant astrocytoma to Grade 4 regardless of histological grade.
+
+- Oligodendroglioma, IDH-mutant and 1p/19q-codeleted (WHO Grades 2 and 3):
+  - Defined by the obligate co-occurrence of an IDH1 or IDH2 mutation AND whole-arm chromosomal co-deletion of 1p and 19q (1p/19q codeletion).
+  - TERT promoter mutations and CIC/FUBP1 mutations frequently co-occur in oligodendrogliomas.
+  - Grade 2 oligodendroglioma exhibits uniform fried-egg appearance and chicken-wire vasculature with favorable survival (> 14-17 years).
+  - Grade 3 oligodendroglioma shows elevated mitosis, prominent microvascular proliferation, or necrosis.
+
+1.2 IDH-Wildtype Gliomas:
+- Glioblastoma, IDH-wildtype (WHO Grade 4):
+  - Defined as an adult-type diffuse astrocytic tumor lacking IDH1/IDH2 mutations.
+  - Histological diagnosis requires microvascular proliferation or palisading necrosis.
+  - Molecular diagnosis: In an IDH-wildtype diffuse astrocytoma lacking necrosis or microvascular proliferation, a diagnosis of Glioblastoma, IDH-wildtype, Grade 4 is warranted if ANY of the following three genetic alterations are present:
+    1. TERT promoter mutation (C228T or C250T).
+    2. EGFR gene amplification (seen in ~40-50% of cases).
+    3. Combined gain of whole chromosome 7 and loss of whole chromosome 10 (+7/-10).
+  - Median overall survival with standard concomitant temozolomide chemoradiotherapy (Stupp regimen) is approximately 14.6 to 20.9 months.

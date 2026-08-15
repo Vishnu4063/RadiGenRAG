@@ -1,0 +1,40 @@
+NCCN Clinical Practice Guidelines in Oncology: Central Nervous System Cancers (Version 2.2023)
+================================================================================================
+
+Section 1: Initial Management and Surgical Resection
+
+1.1 Surgical Principles:
+- Maximal safe surgical resection is the primary initial therapeutic intervention for all adult diffuse gliomas.
+- Gross total resection (GTR) of the contrast-enhancing tumor volume (and non-enhancing FLAIR hyperintensity when safely feasible) is associated with superior overall survival and progression-free survival compared to subtotal resection (STR) or biopsy alone.
+- Intraoperative MRI, functional brain mapping, and fluorescence-guided surgery (5-ALA) should be utilized to maximize resection while preserving neurological function.
+
+Section 2: Post-operative Adjuvant Management by Subtype
+
+2.1 Glioblastoma, IDH-wildtype, WHO Grade 4:
+- Standard of Care (Age < 70, Good Performance Status KPS >= 70):
+  - Concomitant Radiotherapy (60 Gy in 30 fractions over 6 weeks) plus daily Temozolomide (75 mg/m2/day during RT).
+  - Followed by maintenance Temozolomide (150-200 mg/m2/day for 5 consecutive days every 28 days for 6 cycles).
+  - Addition of Tumor Treating Fields (TTFields) starting during maintenance TMZ is recommended based on EF-14 trial demonstrating OS benefit (20.9 months vs 16.0 months).
+- MGMT Unmethylated Glioblastoma:
+  - Standard Radiotherapy (60 Gy) + TMZ +/- TTFields or enrolment in clinical trial evaluating alternative agents (e.g. PARP inhibitors, immunotherapies, anti-angiogenic agents).
+- Elderly or Frail Patients (Age >= 70 or KPS < 70):
+  - Hypofractionated Radiotherapy (40 Gy in 15 fractions or 34 Gy in 10 fractions) plus Temozolomide if MGMT methylated.
+  - Hypofractionated RT alone or TMZ alone if MGMT unmethylated or severely impaired performance status.
+
+2.2 Astrocytoma, IDH-mutant (WHO Grade 2, 3, and 4):
+- Low Risk (Age < 40 and GTR achieved, Grade 2):
+  - Observation or Radiotherapy followed by PCV or Temozolomide.
+- High Risk (Age >= 40, STR/biopsy, or WHO Grade 3/4):
+  - Radiotherapy (54-60 Gy) followed by adjuvant chemotherapy (Temozolomide for 6-12 cycles or PCV regimen).
+  - Grade 4 IDH-mutant astrocytoma is treated aggressively with Stupp regimen (RT + TMZ).
+
+2.3 Oligodendroglioma, IDH-mutant, 1p/19q-codeleted (WHO Grade 2 and 3):
+- Surgical resection followed by Radiotherapy (54 Gy for Grade 2; 59.4 Gy for Grade 3) followed by 6 cycles of adjuvant PCV chemotherapy (Procarbazine 60 mg/m2, CCNU 110 mg/m2, Vincristine 1.4 mg/m2).
+- Procarbazine-CCNU-Vincristine (PCV) remains the gold standard adjuvant chemotherapy regimen for 1p/19q codeleted gliomas based on long-term overall survival superiority demonstrated in phase III clinical trials.
+
+Section 3: Response Assessment & Surveillance Monitoring
+
+3.1 Imaging Protocol:
+- Baseline post-operative MRI within 24-72 hours to assess extent of resection.
+- Surveillance brain MRI (T1, T1c, T2, FLAIR) every 2 to 4 months for high-grade gliomas (Grade 3/4) and every 3 to 6 months for low-grade gliomas (Grade 2).
+- Pseudoprogression (radiation-induced contrast enhancement within 3 months of chemoradiotherapy completion without true tumor progression) occurs in ~20-30% of patients, particularly those with MGMT methylated status. RANO criteria (Response Assessment in Neuro-Oncology) must be applied to differentiate true progression from pseudoprogression.
