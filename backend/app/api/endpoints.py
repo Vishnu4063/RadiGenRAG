@@ -114,7 +114,53 @@ def get_case_detail(case_id: str, db: Session = Depends(get_db)):
     """Retrieves full case payload (predictions, Grad-CAM heatmap URL, RAG report)"""
     c = get_patient_case(db, case_id)
     if not c:
+        # Auto-initialize and score case on-the-fly from patient dataset if available
+        try:
+            from backend.app.services.ml_inference import ml_inference_service, extract_patient_number
+            from backend.app.services.report_orchestrator import ClinicalReportOrchestrator
+            
+            pnum = extract_patient_number(case_id)
+            preds = ml_inference_service.predict_patient(case_id)
+            gradcam_rel = pipeline_runner._generate_gradcam_overlay(case_id, force=True)
+
+            orchestrator = ClinicalReportOrchestrator()
+            rep = orchestrator.generate_patient_report({
+                "patient_id": case_id,
+                "who_grade": preds["who_grade"]["prediction"],
+                "idh_status": preds["idh_status"]["prediction"],
+                "mgmt_methylation": preds["mgmt_methylation"]["prediction"],
+                "codeletion_1p19q": preds["codeletion_1p19q"]["prediction"]
+            })
+            rag_dict = rep.get("report", {})
+            rag_dict["audit_metadata"] = rep.get("audit_metadata")
+            rag_dict["llm_metadata"] = rep.get("llm_metadata")
+            rag_dict["retrieved_context_summary"] = rep.get("retrieved_context_summary")
+
+            save_patient_case_results(
+                db=db,
+                case_id=case_id,
+                who_grade_pred=preds["who_grade"],
+                idh_pred=preds["idh_status"],
+                mgmt_pred=preds["mgmt_methylation"],
+                codeletion_pred=preds["codeletion_1p19q"],
+                gradcam_path=gradcam_rel,
+                rag_report=rag_dict
+            )
+            c = get_patient_case(db, case_id)
+        except Exception as e:
+            logger.error(f"Error auto-initializing dataset case {case_id}: {e}")
+
+    if not c:
         raise HTTPException(status_code=404, detail=f"Case ID '{case_id}' not found.")
+
+    # Ensure gradcam overlay file is present on disk
+    saliency_dir = Path(settings.PROJECT_ROOT) / "data" / "output_saliency"
+    img_file = saliency_dir / f"{case_id}_gradcam.png"
+    if not img_file.exists():
+        try:
+            pipeline_runner._generate_gradcam_overlay(case_id, force=True)
+        except Exception as e:
+            logger.warning(f"Error generating missing image for {case_id}: {e}")
     
     return format_case_detail_response(c)
 

@@ -199,10 +199,11 @@ class LLMService:
         Generates deterministic, highly accurate clinical JSON report offline.
         Uses rule-based extraction from user prompt and retrieved guidelines.
         """
-        idh = "mutated" if "mutant" in user_prompt.lower() or "idh1" in user_prompt.lower() else "wildtype"
-        mgmt = "methylated" if "methylated" in user_prompt.lower() else "unmethylated"
-        codeletion = "co-deleted" if "codeleted" in user_prompt.lower() or "1p/19q" in user_prompt.lower() else "intact"
-        grade = "Grade 4" if "grade 4" in user_prompt.lower() or "gbm" in user_prompt.lower() else "Grade 3"
+        prompt_lower = user_prompt.lower()
+        idh = "mutated" if ("mutat" in prompt_lower or "idh1" in prompt_lower) and "wildtype" not in prompt_lower else "wildtype"
+        mgmt = "unmethylated" if "unmethylated" in prompt_lower else "methylated"
+        codeletion = "co-deleted" if "codeleted" in prompt_lower and "intact" not in prompt_lower else "intact"
+        grade = "Grade 4" if "grade 4" in prompt_lower or "gbm" in prompt_lower else "Grade 3"
 
         mock_json = {
             "executive_summary": (
